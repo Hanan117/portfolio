@@ -30,8 +30,7 @@ export function Projects({ projects }: { projects: Project[] }) {
               </h2>
             </div>
             <p className="max-w-md text-sm text-white/65">
-              Dibangun untuk memudahkan orang lain menyelesaikan masalah sehari-hari—mulai dari
-              perizinan santri, pelacakan kebiasaan, hingga pembelajaran bahasa Inggris.
+              Membuat aplikasi untuk memudahkan orang lain dalam menyelesaikan masalah.
             </p>
           </div>
         </Reveal>

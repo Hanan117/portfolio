@@ -77,7 +77,7 @@ export const projects: Project[] = [
     year: 2024,
     role: 'Solo Developer',
     summary:
-      'Aplikasi perizinan santri untuk memudahkan pengelolaan izin keluar-masuk pondok secara terstruktur.',
+      'Aplikasi perizinan santri untuk memudahkan pengelolaan izin keluar-masuk pondok.',
     process: processLine,
     outcome: 'Aplikasi berjalan dengan alur perizinan yang jelas dan mudah digunakan.',
     techStack: ['HTML', 'CSS', 'JavaScript'],
@@ -92,7 +92,7 @@ export const projects: Project[] = [
     year: 2024,
     role: 'Solo Developer',
     summary:
-      'Aplikasi habit creation untuk membantu pengguna membangun serta melacak kebiasaan baik harian.',
+      'Aplikasi habit creation untuk membantu pengguna membangun kebiasaan baik.',
     process: processLine,
     outcome: 'Aplikasi berjalan dengan fitur pelacakan kebiasaan harian.',
     techStack: ['HTML', 'CSS', 'JavaScript'],
@@ -107,7 +107,7 @@ export const projects: Project[] = [
     year: 2024,
     role: 'Solo Developer',
     summary:
-      'Aplikasi baca buku untuk membantu pengguna mengelola daftar bacaan (reading list) dan progres halaman.',
+      'Aplikasi baca buku untuk membantu pengguna mengelola reading list.',
     process: processLine,
     outcome: 'Aplikasi berjalan dengan fitur daftar buku dan progres baca.',
     techStack: ['HTML', 'CSS', 'JavaScript'],
@@ -122,7 +122,7 @@ export const projects: Project[] = [
     year: 2024,
     role: 'Solo Developer',
     summary:
-      'Aplikasi English learning dengan latihan kosakata interaktif dan kuis untuk belajar bahasa Inggris.',
+      'Aplikasi English learning untuk membantu pengguna belajar bahasa Inggris.',
     process: processLine,
     outcome: 'Aplikasi berjalan dengan fitur latihan kosakata dan kuis.',
     techStack: ['HTML', 'CSS', 'JavaScript'],
@@ -133,14 +133,14 @@ export const projects: Project[] = [
   },
   {
     slug: 'portofolio',
-    title: 'Portofolio 3D Interaktif',
+    title: 'Portofolio',
     year: 2025,
     role: 'Solo Developer',
     summary:
-      'Portofolio pribadi dinamis dengan kanvas interaktif Nexa, lapisan 3D ambient, animasi scroll-driven, dan pengelolaan data via Supabase.',
+      'Portofolio pribadi yang menampilkan profil, skill, proyek, dan pengalaman.',
     process: 'Merancang UI, membangun dengan Next.js + Tailwind + Supabase, deploy ke Vercel.',
     outcome: 'Portofolio live dengan konten dinamis dan pengalaman 3D interaktif.',
-    techStack: ['Next.js 15', 'TypeScript', 'Tailwind v4', 'Supabase', 'Vercel'],
+    techStack: ['Next.js', 'TypeScript', 'Tailwind', 'Supabase', 'Vercel'],
     thumbnailUrl: '/images/proj-portfolio.jpg',
     gallery: [],
     featured: true,
@@ -167,7 +167,7 @@ export const experience: Experience[] = [
     org: 'Pondok IT',
     period: '5 bulan',
     description:
-      'Menyelesaikan berbagai latihan koding intensif serta membangun proyek-proyek pembelajaran aplikasi web dari perancangan UI hingga integrasi database sederhana selama masa pendidikan di Pondok IT.',
+      'Menyelesaikan berbagai latihan koding dan proyek pembelajaran selama masa pendidikan di Pondok IT.',
     sortOrder: 1,
   },
 ]
