@@ -1,0 +1,866 @@
+
+<!DOCTYPE html><html lang="id" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Hanan Ashrawi Manap — Web Developer &amp; AI Enthusiast</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6a88a162dcd9d4c0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#1F5E5B',
+        'light-primary': '#973311',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B84A27',
+        'light-on-primary-container': '#FFECE7',
+        'light-secondary': '#2A6864',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#AEEBE7',
+        'light-on-secondary-container': '#2F6C69',
+        'light-tertiary': '#005C7A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00769B',
+        'light-on-tertiary-container': '#E1F3FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#241916',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#EBD5D0',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FFE9E4',
+        'light-surface-container-high': '#F9E4DE',
+        'light-surface-container-highest': '#F4DED8',
+        'light-on-surface': '#241916',
+        'light-surface-variant': '#FCDCD3',
+        'light-on-surface-variant': '#57423C',
+        'light-outline': '#8B716A',
+        'light-outline-variant': '#DEC0B8',
+        'light-inverse-surface': '#3A2D2A',
+        'light-inverse-on-surface': '#FFEDE8',
+        'light-inverse-primary': '#FFB59F',
+        'dark-primary': '#FFB59F',
+        'dark-on-primary': '#5E1600',
+        'dark-primary-container': '#B84A27',
+        'dark-on-primary-container': '#FFECE7',
+        'dark-secondary': '#95D1CD',
+        'dark-on-secondary': '#003735',
+        'dark-secondary-container': '#0D524F',
+        'dark-on-secondary-container': '#87C3BF',
+        'dark-tertiary': '#7DD1FA',
+        'dark-on-tertiary': '#003547',
+        'dark-tertiary-container': '#00769B',
+        'dark-on-tertiary-container': '#E1F3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1B110E',
+        'dark-on-background': '#F4DED8',
+        'dark-surface': '#1B110E',
+        'dark-surface-dim': '#1B110E',
+        'dark-surface-bright': '#443632',
+        'dark-surface-container-lowest': '#160C09',
+        'dark-surface-container-low': '#241916',
+        'dark-surface-container': '#281D1A',
+        'dark-surface-container-high': '#332724',
+        'dark-surface-container-highest': '#3F322E',
+        'dark-on-surface': '#F4DED8',
+        'dark-surface-variant': '#57423C',
+        'dark-on-surface-variant': '#DEC0B8',
+        'dark-outline': '#A68B83',
+        'dark-outline-variant': '#57423C',
+        'dark-inverse-surface': '#F4DED8',
+        'dark-inverse-on-surface': '#3A2D2A',
+        'dark-inverse-primary': '#A53C1A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Work Sans"', 'sans-serif'],
+        'body': ['"Work Sans"', 'sans-serif'],
+        'label': ['"Fira Code"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&amp;family=Figtree:wght@400;500;600;700&amp;family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :root {
+      --nx-accent: #C6F432;
+      --nx-accent-ink: #0B0D05;
+      --nx-accent-glow: rgba(198, 244, 50, 0.25);
+      --nx-grid-glow: rgba(198, 244, 50, 0.16);
+      --cursor-x: 820px;
+      --cursor-y: 520px;
+    }
+
+    body {
+      background-color: #0A0A0A;
+      color: #FAFAFA;
+      font-family: 'Figtree', sans-serif;
+    }
+
+    .font-archivo {
+      font-family: 'Archivo', sans-serif;
+    }
+
+    .font-figtree {
+      font-family: 'Figtree', sans-serif;
+    }
+
+    .font-mono-code {
+      font-family: 'Fira Code', monospace;
+    }
+
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    .nexa-grid-base {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+      background-size: 72px 72px;
+    }
+
+    .nexa-grid-glow {
+      background-image:
+        linear-gradient(to right, var(--nx-accent) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--nx-accent) 1px, transparent 1px);
+      background-size: 72px 72px;
+      opacity: 0.85;
+      mask-image: radial-gradient(400px circle at var(--cursor-x) var(--cursor-y), #000 0%, rgba(0, 0, 0, 0.45) 48%, transparent 78%);
+      -webkit-mask-image: radial-gradient(400px circle at var(--cursor-x) var(--cursor-y), #000 0%, rgba(0, 0, 0, 0.45) 48%, transparent 78%);
+    }
+
+    .nexa-cursor-aura {
+      background: radial-gradient(380px circle at var(--cursor-x) var(--cursor-y), var(--nx-accent-glow) 0%, transparent 72%);
+    }
+
+    .accent-glow {
+      box-shadow: 0 0 28px var(--nx-accent-glow);
+    }
+
+    .character-blend {
+      mask-image: linear-gradient(to bottom, #000 76%, transparent 100%);
+      -webkit-mask-image: linear-gradient(to bottom, #000 76%, transparent 100%);
+    }
+
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 220ms cubic-bezier(0.2, 0, 0, 1), border-color 200ms ease;
+    }
+  </style>
+</head>
+<body class="bg-[#0A0A0A] text-[#FAFAFA] antialiased">
+  <div id="page-root" class="min-h-[1024px] flex flex-col bg-[#0A0A0A]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 7.1 Top Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-[#0A0A0A]/95 border-b border-[#262626] backdrop-blur-md">
+      <div class="w-full px-5 sm:px-6 h-16 flex items-center justify-between gap-4">
+        <!-- Brand: AA / ASHRAWI -->
+        <a href="#home" class="flex items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 rounded-md" style="outline-color: var(--nx-accent);">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg font-archivo font-black text-sm tracking-tight" style="background-color: var(--nx-accent); color: var(--nx-accent-ink);">AA</span>
+          <span class="font-archivo font-bold text-base tracking-wide text-white">ASHRAWI</span>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-7">
+          <a href="#home" class="text-sm font-medium text-white hover:opacity-80 transition-opacity">Home</a>
+          <a href="#about" class="text-sm font-medium text-white/70 hover:text-white transition-colors">About</a>
+          <a href="#skills" class="text-sm font-medium text-white/70 hover:text-white transition-colors">Skills</a>
+          <a href="#projects" class="text-sm font-medium text-white/70 hover:text-white transition-colors">Projects</a>
+          <a href="#experience" class="text-sm font-medium text-white/70 hover:text-white transition-colors">Experience</a>
+          <a href="#contact" class="text-sm font-medium text-white/70 hover:text-white transition-colors">Contact</a>
+        </nav>
+
+        <!-- Status Pill + Hamburger -->
+        <div class="flex items-center gap-4">
+          <a href="#contact" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#141414] border border-[#262626] text-xs sm:text-sm font-medium text-white hover:border-white/30 transition-colors">
+            <span class="w-2 h-2 rounded-full bg-[#22C55E] shrink-0" aria-hidden="true"></span>
+            <span class="whitespace-nowrap">Open to Internship</span>
+            <span class="material-symbols-outlined text-sm text-white/80" aria-hidden="true">arrow_outward</span>
+          </a>
+
+          <button type="button" id="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-lg text-white hover:bg-white/10 transition-colors">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Nav Drawer -->
+      <nav id="mobile-nav" hidden aria-label="Navigasi mobile" class="lg:hidden border-t border-[#262626] bg-[#0F0F0F] px-6 py-4 flex flex-wrap items-center gap-5">
+        <a href="#home" class="text-sm font-medium text-white">Home</a>
+        <a href="#about" class="text-sm font-medium text-white/75">About</a>
+        <a href="#skills" class="text-sm font-medium text-white/75">Skills</a>
+        <a href="#projects" class="text-sm font-medium text-white/75">Projects</a>
+        <a href="#experience" class="text-sm font-medium text-white/75">Experience</a>
+        <a href="#contact" class="text-sm font-medium text-white/75">Contact</a>
+      </nav>
+    </header>
+
+    <!-- 7.2 Hero (Nexa Canvas + 3D Ambient Grid) -->
+    <section id="home" class="relative flex min-h-[820px] border-b border-[#262626] overflow-hidden">
+      <!-- Left Vertical Tool Rail + 5 Theme Swatches -->
+      <aside aria-label="Alat kanvas dan tema aksen" class="relative z-20 w-14 sm:w-16 shrink-0 bg-[#0A0A0A] border-r border-[#262626] py-5 flex flex-col items-center justify-between gap-6">
+        <div class="flex flex-col items-center gap-2.5" role="toolbar" aria-label="Alat desain">
+          <button type="button" data-tool="Select" aria-pressed="true" aria-label="Select tool" title="Select" class="tool-btn w-10 h-10 rounded-xl flex items-center justify-center transition-colors" style="background-color: var(--nx-accent); color: var(--nx-accent-ink);">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">arrow_selector_tool</span>
+          </button>
+          <button type="button" data-tool="Move" aria-pressed="false" aria-label="Move tool" title="Move" class="tool-btn w-10 h-10 rounded-xl flex items-center justify-center text-white/65 hover:text-white hover:bg-white/10 transition-colors">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">open_with</span>
+          </button>
+          <button type="button" data-tool="Marquee" aria-pressed="false" aria-label="Marquee tool" title="Marquee" class="tool-btn w-10 h-10 rounded-xl flex items-center justify-center text-white/65 hover:text-white hover:bg-white/10 transition-colors">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">select</span>
+          </button>
+          <button type="button" data-tool="Zoom" aria-pressed="false" aria-label="Zoom tool" title="Zoom" class="tool-btn w-10 h-10 rounded-xl flex items-center justify-center text-white/65 hover:text-white hover:bg-white/10 transition-colors">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">zoom_in</span>
+          </button>
+          <button type="button" data-tool="Brush" aria-pressed="false" aria-label="Brush tool" title="Brush" class="tool-btn w-10 h-10 rounded-xl flex items-center justify-center text-white/65 hover:text-white hover:bg-white/10 transition-colors">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">brush</span>
+          </button>
+          <button type="button" data-tool="Text" aria-pressed="false" aria-label="Text tool" title="Text" class="tool-btn w-10 h-10 rounded-xl flex items-center justify-center text-white/65 hover:text-white hover:bg-white/10 transition-colors">
+            <span class="font-archivo font-bold text-base leading-none" aria-hidden="true">T</span>
+          </button>
+          <button type="button" data-tool="Pen" aria-pressed="false" aria-label="Pen tool" title="Pen" class="tool-btn w-10 h-10 rounded-xl flex items-center justify-center text-white/65 hover:text-white hover:bg-white/10 transition-colors">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">draw</span>
+          </button>
+        </div>
+
+        <div class="w-6 h-px bg-[#262626]" aria-hidden="true"></div>
+
+        <!-- 5 Nexa Theme Swatches: lime, violet, sky, coral, rose -->
+        <div class="flex flex-col items-center gap-2.5" role="radiogroup" aria-label="Tema warna aksen">
+          <button type="button" data-hex="#C6F432" data-glow="rgba(198,244,50,0.25)" data-grid="rgba(198,244,50,0.16)" aria-label="Tema Lime" aria-checked="true" role="radio" class="swatch-btn w-6 h-6 rounded-full ring-2 ring-white ring-offset-2 ring-offset-[#0A0A0A] transition-transform hover:scale-110" style="background-color: #C6F432;"></button>
+          <button type="button" data-hex="#A78BFA" data-glow="rgba(167,139,250,0.25)" data-grid="rgba(167,139,250,0.16)" aria-label="Tema Violet" aria-checked="false" role="radio" class="swatch-btn w-6 h-6 rounded-full opacity-80 hover:opacity-100 transition-transform hover:scale-110" style="background-color: #A78BFA;"></button>
+          <button type="button" data-hex="#5CCBFF" data-glow="rgba(92,203,255,0.25)" data-grid="rgba(92,203,255,0.16)" aria-label="Tema Sky" aria-checked="false" role="radio" class="swatch-btn w-6 h-6 rounded-full opacity-80 hover:opacity-100 transition-transform hover:scale-110" style="background-color: #5CCBFF;"></button>
+          <button type="button" data-hex="#FF7A59" data-glow="rgba(255,122,89,0.25)" data-grid="rgba(255,122,89,0.16)" aria-label="Tema Coral" aria-checked="false" role="radio" class="swatch-btn w-6 h-6 rounded-full opacity-80 hover:opacity-100 transition-transform hover:scale-110" style="background-color: #FF7A59;"></button>
+          <button type="button" data-hex="#FF6FB5" data-glow="rgba(255,111,181,0.25)" data-grid="rgba(255,111,181,0.16)" aria-label="Tema Rose" aria-checked="false" role="radio" class="swatch-btn w-6 h-6 rounded-full opacity-80 hover:opacity-100 transition-transform hover:scale-110" style="background-color: #FF6FB5;"></button>
+        </div>
+
+        <button type="button" id="reset-canvas" aria-label="Reset kanvas" title="Reset" class="w-9 h-9 rounded-full flex items-center justify-center text-white/60 hover:text-white hover:bg-white/10 transition-colors">
+          <span class="material-symbols-outlined text-xl" aria-hidden="true">undo</span>
+        </button>
+      </aside>
+
+      <!-- Main Hero Canvas -->
+      <div id="hero-canvas" class="relative flex-1 bg-[#0A0A0A] overflow-hidden">
+        <div class="pointer-events-none absolute inset-0 nexa-grid-base" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute inset-0 nexa-cursor-aura" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute inset-0 nexa-grid-glow" aria-hidden="true"></div>
+
+        <!-- Right-side Borderless 3D Character + Hover Greeting -->
+        <div id="character-wrapper" class="hidden md:block absolute right-0 bottom-0 w-[50%] lg:w-[46%] h-[92%] group">
+          <div id="character-greeting" class="opacity-0 group-hover:opacity-100 transition-opacity duration-200 absolute top-14 left-8 z-20 px-4 py-2 rounded-full bg-[#141414] border border-[#262626] text-xs font-medium text-white shadow-lg">
+            Hi, I am <span class="accent-text font-semibold" style="color: var(--nx-accent);">A Hanan</span> 👋
+          </div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCtEbWme4gwSz0_4kkKrF2pfOVbAZ8zpPxoMwzPGpo8rVi2mVi8j2hx4AqXutVMhLOdLoRQmBlNV737jEA-urOhK0rf2a_LpKemihIrX3fWapUCAvohf1KgKoLQ-6_e4_al3UHeuIsT75sqqJoe3jxbF8eGIhqM439-1n2Y18j624ocPAcI31Dyn-QlOKMNNicJKBO_7P2_RQxT1JUzOfIvjgrSSPHdSLZc3lN1ssXeJVvKCKBianNHpGg" alt="Potret 3D A Hanan Ashrawi Manap mengenakan hoodie hitam dengan tali hijau neon" class="w-full h-full object-cover object-top mix-blend-lighten" data-stitch-original-src="40e559f6e6e8ac59===../../uploads/potret-3d-pria-dengan-hoodie-hijau-neon-b44bb0.png">
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-20 h-full max-w-7xl mx-auto px-6 sm:px-10 lg:px-14 pt-6 pb-8 flex flex-col justify-between gap-10">
+          <!-- Canvas Info Bar -->
+          <div class="flex items-center gap-3">
+            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-[#141414] border border-[#262626] text-xs font-medium text-white">
+              <span id="active-tool-name">Select</span>
+              <span class="material-symbols-outlined text-sm text-white/80" aria-hidden="true">arrow_selector_tool</span>
+            </span>
+            <span class="font-mono-code text-xs text-white/60">Portfolio 2025</span>
+          </div>
+
+          <!-- Left-Aligned Hero Copy & CTAs -->
+          <div class="max-w-2xl flex flex-col items-start gap-6 my-auto">
+            <!-- Rotating Discipline Pill -->
+            <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-[#141414] border border-[#262626]">
+              <span class="w-2 h-2 rounded-full accent-bg" style="background-color: var(--nx-accent);" aria-hidden="true"></span>
+              <span class="text-xs sm:text-sm text-white/70">Focus on</span>
+              <span id="discipline-rotator" class="text-xs sm:text-sm font-semibold accent-text" style="color: var(--nx-accent);">Web Development</span>
+            </div>
+
+            <!-- Massive Archivo Headline (2-line stacked: A HANAN / ASHRAWI) -->
+            <h1 class="font-archivo font-black uppercase text-5xl sm:text-6xl lg:text-[84px] leading-[0.94] tracking-tight">
+              <span class="block text-white">A HANAN</span>
+              <span class="block accent-text" style="color: var(--nx-accent);">ASHRAWI</span>
+            </h1>
+
+            <!-- Bio Description -->
+            <p class="text-base sm:text-lg text-white/75 max-w-xl leading-relaxed text-pretty">
+              Web Developer dan AI Enthusiast yang gemar mengeksplorasi kecerdasan buatan serta pengembangan aplikasi web modern. Berbekal penguasaan bahasa Inggris yang baik, saya membawa nilai integritas, ketelitian, dan kemampuan adaptasi ke dalam setiap proyek yang saya kerjakan.
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <a href="#projects" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl font-semibold text-sm accent-bg accent-glow transition-transform hover:scale-[1.02]" style="background-color: var(--nx-accent); color: var(--nx-accent-ink);">
+                <span>See Projects</span>
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <a href="#contact" class="inline-flex items-center justify-center px-7 py-3.5 rounded-xl bg-[#141414] text-white font-semibold text-sm border border-[#262626] hover:bg-white/10 transition-colors">
+                <span>Contact Me</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Bottom-Right Stat Cards (from PRD §14 & §18.4) -->
+          <div class="flex justify-end w-full pt-4">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 w-full lg:w-auto">
+              <article class="min-w-[172px] rounded-2xl bg-[#141414]/65 border border-[#262626] px-5 py-4 flex flex-col gap-1.5 backdrop-blur-sm">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-base accent-text" style="color: var(--nx-accent);" aria-hidden="true">folder</span>
+                  <span class="font-mono-code text-[11px] tracking-wider text-white/65 uppercase">PROJECTS</span>
+                </div>
+                <span class="font-archivo text-2xl sm:text-3xl font-bold text-white tabular-nums">5</span>
+                <span class="text-xs text-white/60">Built solo</span>
+              </article>
+
+              <article class="min-w-[172px] rounded-2xl bg-[#141414]/65 border border-[#262626] px-5 py-4 flex flex-col gap-1.5 backdrop-blur-sm">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-base accent-text" style="color: var(--nx-accent);" aria-hidden="true">calendar_today</span>
+                  <span class="font-mono-code text-[11px] tracking-wider text-white/65 uppercase">TRAINING</span>
+                </div>
+                <span class="font-archivo text-2xl sm:text-3xl font-bold text-white tabular-nums">05</span>
+                <span class="text-xs text-white/60">Months at Pondok IT</span>
+              </article>
+
+              <article class="min-w-[172px] rounded-2xl bg-[#141414]/65 border border-[#262626] px-5 py-4 flex flex-col gap-1.5 backdrop-blur-sm">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-base accent-text" style="color: var(--nx-accent);" aria-hidden="true">public</span>
+                  <span class="font-mono-code text-[11px] tracking-wider text-white/65 uppercase">EDITION</span>
+                </div>
+                <span class="font-archivo text-2xl sm:text-3xl font-bold text-white tabular-nums">2025</span>
+                <span class="text-xs text-white/60">Portfolio edition</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7.3 About Section -->
+    <section id="about" class="bg-[#0A0A0A] py-20 px-6 sm:px-10 lg:px-16 border-b border-[#262626]">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl bg-[#141414] border border-[#262626] p-3">
+            <div class="aspect-[4/5] rounded-xl overflow-hidden bg-[#0F0F0F]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHmm72I-rhRb4xakic6JOW-8OX5XZxZRnd4HDvSFw1kBqHuWtbs-qLq2TMyYFQHfmpNs08SPKvnT0EhsbKzcwjvdF632zi3vH13aPlm-RMH4mXVasZwnDw4hWo4DigCiUwD2KsR1yEl_cX5ICEMXUNWwp0te6hOG7eV0i4KtrZmZIOjPnY6DhECoR39UY4qAF7AKfhdx8gYmBVp5eBY8K95rBCjc9A9q6H0buy5uSbIhpRVJdZKUd9Mkby" alt="A Hanan Ashrawi Manap bekerja dengan laptop" class="w-full h-full object-cover object-top" data-stitch-original-src="1a3b9dd139d5ef2b===../../uploads/new-1cb21f.jpg">
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 flex flex-col gap-6">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="font-mono-code text-xs uppercase tracking-widest accent-text" style="color: var(--nx-accent);">TENTANG SAYA</span>
+            <span class="px-3 py-1 rounded-full bg-[#141414] border border-[#262626] text-xs font-medium text-white/85">English Proficiency</span>
+          </div>
+
+          <div>
+            <h2 class="font-archivo font-extrabold text-3xl sm:text-4xl text-white">A Hanan Ashrawi Manap</h2>
+            <p class="text-base font-medium mt-1 accent-text" style="color: var(--nx-accent);">Web Developer and AI Enthusiast</p>
+          </div>
+
+          <p class="text-base text-white/75 leading-relaxed text-pretty">
+            Web Developer dan AI Enthusiast yang gemar mengeksplorasi kecerdasan buatan serta pengembangan aplikasi web modern. Berbekal penguasaan bahasa Inggris yang baik, saya membawa nilai integritas, ketelitian, dan kemampuan adaptasi ke dalam setiap proyek yang saya kerjakan.
+          </p>
+
+          <!-- 3 Nilai Utama -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+            <div class="rounded-xl bg-[#141414] border border-[#262626] p-4 flex flex-col gap-1">
+              <span class="material-symbols-outlined text-lg accent-text" style="color: var(--nx-accent);" aria-hidden="true">verified</span>
+              <h3 class="text-sm font-bold text-white">Integritas</h3>
+              <p class="text-xs text-white/60">Komitmen penuh terhadap kualitas dan tanggung jawab kode.</p>
+            </div>
+            <div class="rounded-xl bg-[#141414] border border-[#262626] p-4 flex flex-col gap-1">
+              <span class="material-symbols-outlined text-lg accent-text" style="color: var(--nx-accent);" aria-hidden="true">center_focus_strong</span>
+              <h3 class="text-sm font-bold text-white">Ketelitian</h3>
+              <p class="text-xs text-white/60">Detail-oriented dengan daya ingat kuat pada alur sistem.</p>
+            </div>
+            <div class="rounded-xl bg-[#141414] border border-[#262626] p-4 flex flex-col gap-1">
+              <span class="material-symbols-outlined text-lg accent-text" style="color: var(--nx-accent);" aria-hidden="true">bolt</span>
+              <h3 class="text-sm font-bold text-white">Adaptasi</h3>
+              <p class="text-xs text-white/60">Cepat menguasai teknologi web dan ekosistem AI terbaru.</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#141414] border border-[#262626] text-xs font-semibold text-white hover:border-white/30 transition-colors">
+              <span>GitHub</span>
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_outward</span>
+            </a>
+            <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#141414] border border-[#262626] text-xs font-semibold text-white hover:border-white/30 transition-colors">
+              <span>LinkedIn</span>
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_outward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7.4 Skills Section -->
+    <section id="skills" class="bg-[#0D0D0D] py-20 px-6 sm:px-10 lg:px-16 border-b border-[#262626]">
+      <div class="max-w-6xl mx-auto flex flex-col gap-10">
+        <div class="flex flex-col gap-2">
+          <span class="font-mono-code text-xs uppercase tracking-widest accent-text" style="color: var(--nx-accent);">KEMAMPUAN &amp; ALAT</span>
+          <h2 class="font-archivo font-extrabold text-3xl sm:text-4xl text-white">Skills &amp; Tech Stack</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Hard Skills -->
+          <article class="rounded-2xl bg-[#141414] border border-[#262626] p-6 flex flex-col gap-4">
+            <div class="flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-xl accent-text" style="color: var(--nx-accent);" aria-hidden="true">code</span>
+              <h3 class="text-lg font-bold text-white">Hard Skills</h3>
+            </div>
+            <ul class="flex flex-col gap-2.5 text-sm text-white/80">
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full accent-bg" style="background-color: var(--nx-accent);"></span>Web Development</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full accent-bg" style="background-color: var(--nx-accent);"></span>Programming</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full accent-bg" style="background-color: var(--nx-accent);"></span>Prompt Engineering &amp; AI Integration</li>
+            </ul>
+          </article>
+
+          <!-- Tools -->
+          <article class="rounded-2xl bg-[#141414] border border-[#262626] p-6 flex flex-col gap-4">
+            <div class="flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-xl accent-text" style="color: var(--nx-accent);" aria-hidden="true">build</span>
+              <h3 class="text-lg font-bold text-white">Tools</h3>
+            </div>
+            <ul class="flex flex-col gap-2.5 text-sm text-white/80">
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full accent-bg" style="background-color: var(--nx-accent);"></span>VS Code</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full accent-bg" style="background-color: var(--nx-accent);"></span>Git &amp; GitHub</li>
+            </ul>
+          </article>
+
+          <!-- Soft Skills -->
+          <article class="md:col-span-2 lg:col-span-1 rounded-2xl bg-[#141414] border border-[#262626] p-6 flex flex-col gap-4">
+            <div class="flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-xl accent-text" style="color: var(--nx-accent);" aria-hidden="true">psychology</span>
+              <h3 class="text-lg font-bold text-white">Soft Skills</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-full bg-[#0A0A0A] border border-[#262626] text-xs text-white/80">Ketelitian tinggi &amp; daya ingat kuat</span>
+              <span class="px-3 py-1.5 rounded-full bg-[#0A0A0A] border border-[#262626] text-xs text-white/80">Disiplin &amp; manajemen waktu</span>
+              <span class="px-3 py-1.5 rounded-full bg-[#0A0A0A] border border-[#262626] text-xs text-white/80">Problem Solving &amp; berpikir logis</span>
+              <span class="px-3 py-1.5 rounded-full bg-[#0A0A0A] border border-[#262626] text-xs text-white/80">Cepat beradaptasi dengan teknologi baru</span>
+              <span class="px-3 py-1.5 rounded-full bg-[#0A0A0A] border border-[#262626] text-xs text-white/80">Komunikasi lintas bahasa &amp; kerja sama tim</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7.5 Projects Section (5 Proyek Unggulan) -->
+    <section id="projects" class="bg-[#0A0A0A] py-20 px-6 sm:px-10 lg:px-16 border-b border-[#262626]">
+      <div class="max-w-6xl mx-auto flex flex-col gap-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div class="flex flex-col gap-2">
+            <span class="font-mono-code text-xs uppercase tracking-widest accent-text" style="color: var(--nx-accent);">KARYA PILIHAN (SOLO DEVELOPER)</span>
+            <h2 class="font-archivo font-extrabold text-3xl sm:text-4xl text-white">5 Proyek Unggulan</h2>
+          </div>
+          <p class="text-sm text-white/65 max-w-md">
+            Dibangun untuk memudahkan orang lain menyelesaikan masalah sehari-hari—mulai dari perizinan santri, pelacakan kebiasaan, hingga pembelajaran bahasa Inggris.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Project 1: Santri Permit -->
+          <article class="tilt-card rounded-2xl bg-[#141414] border border-[#262626] p-4 flex flex-col gap-4 hover:border-white/30">
+            <div class="aspect-video rounded-xl overflow-hidden bg-[#0F0F0F]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBznCRwUBK-uRkBpA_jNGEwYTamRo18XwAyyuz4HNEsrJ8o5cxraXJUWfJKWB-zv35X_vDdaOnh40qMbHZXAdYDrYojErooGJVuJYeWZRgtu5DNvyrthwbzToyinxKtDlqw7LKwnvWABm9OptusJN_-RZSKUnU8YTMljg5USs479mNPiUKBFA9UKO-tjxclIRL2lbjODM7wAvx3m1gX8JCAZbsS_Mb1o0FqvAn4SdNKEBtlzLHr" alt="Antarmuka aplikasi Santri Permit" class="w-full h-full object-cover" data-stitch-original-src="668b28e958731e50===../../images/proj_santri.jpg">
+            </div>
+            <div class="flex flex-col gap-2 flex-1">
+              <div class="flex items-center justify-between">
+                <span class="font-mono-code text-xs accent-text tabular-nums" style="color: var(--nx-accent);">2024 · SOLO DEV</span>
+                <span class="text-xs text-white/50">01</span>
+              </div>
+              <h3 class="text-xl font-bold text-white">Santri Permit</h3>
+              <p class="text-sm text-white/70 flex-1">Aplikasi perizinan santri untuk memudahkan pengelolaan izin keluar-masuk pondok secara terstruktur.</p>
+              <div class="flex flex-wrap gap-1.5 pt-2">
+                <span class="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#262626] font-mono-code text-[11px] text-white/75">HTML</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#262626] font-mono-code text-[11px] text-white/75">CSS</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#262626] font-mono-code text-[11px] text-white/75">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: LifeUp -->
+          <article class="tilt-card rounded-2xl bg-[#141414] border border-[#262626] p-4 flex flex-col gap-4 hover:border-white/30">
+            <div class="aspect-video rounded-xl overflow-hidden bg-[#0F0F0F]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCjQjWMOdow0_eREDXIZ4uupMnRNgvcQDh0xSdwC4cnCqSLPV8Ut61R2vxWhnW55VVti8P4nVebO92R7vrNg8lqV0VDmT85k0rlXCgHJTxw_WgE61AxKuOzPewncqgfLOZGmCj6hNNZmLCDO7-ywNU8tQbKx9aMQuHcPjQg9BF8Y_9L_k9fWAU6gFHoik9mj04Dvvmi6hnUUJbfVL2NwlTx2ExaUKOVX7Cc0ckOiv-eCQ8G7kg" alt="Antarmuka aplikasi LifeUp" class="w-full h-full object-cover" data-stitch-original-src="df5941d23c6c0b59===../../images/proj_lifeup.jpg">
+            </div>
+            <div class="flex flex-col gap-2 flex-1">
+              <div class="flex items-center justify-between">
+                <span class="font-mono-code text-xs accent-text tabular-nums" style="color: var(--nx-accent);">2024 · SOLO DEV</span>
+                <span class="text-xs text-white/50">02</span>
+              </div>
+              <h3 class="text-xl font-bold text-white">LifeUp</h3>
+              <p class="text-sm text-white/70 flex-1">Aplikasi habit creation untuk membantu pengguna membangun serta melacak kebiasaan baik harian.</p>
+              <div class="flex flex-wrap gap-1.5 pt-2">
+                <span class="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#262626] font-mono-code text-[11px] text-white/75">HTML</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#262626] font-mono-code text-[11px] text-white/75">CSS</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#262626] font-mono-code text-[11px] text-white/75">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Literacy -->
+          <article class="tilt-card rounded-2xl bg-[#141414] border border-[#262626] p-4 flex flex-col gap-4 hover:border-white/30">
+            <div class="aspect-video rounded-xl overflow-hidden bg-[#0F0F0F]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCvhLsHynYTWbp5_7pdP7Nt7lyE-BhPd6q3DS4vUlD7apN59OjsXDh8AlU77fjWimnGvAhAIMoAjWaFmPVC98IS7yzW5jW1KAILeUrJhmLkEAxoRupM8WttvgjZNcXruKswi9JTW7Vvi4P8D8r2ABodiCYouQDrRUZJC8QXQF46Kp4_bEvbaWkbYgHAgBdFGrNlA6J-Swvo3UohYx5hX0E2sO4u951h-C6O3-R8bnuqWNjS6Tbi0K5j" alt="Antarmuka aplikasi Literacy" class="w-full h-full object-cover" data-stitch-original-src="3ca9e3eccb94c22f===../../images/proj_literacy.jpg">
+            </div>
+            <div class="flex flex-col gap-2 flex-1">
+              <div class="flex items-center justify-between">
+                <span class="font-mono-code text-xs accent-text tabular-nums" style="color: var(--nx-accent);">2024 · SOLO DEV</span>
+                <span class="text-xs text-white/50">03</span>
+              </div>
+              <h3 class="text-xl font-bold text-white">Literacy</h3>
+              <p class="text-sm text-white/70 flex-1">Aplikasi baca buku untuk membantu pengguna mengelola daftar bacaan (reading list) dan progres halaman.</p>
+              <div class="flex flex-wrap gap-1.5 pt-2">
+                <span class="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#262626] font-mono-code text-[11px] text-white/75">HTML</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#262626] font-mono-code text-[11px] text-white/75">CSS</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#262626] font-mono-code text-[11px] text-white/75">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Voxly -->
+          <article class="tilt-card rounded-2xl bg-[#141414] border border-[#262626] p-4 flex flex-col gap-4 hover:border-white/30">
+            <div class="aspect-video rounded-xl overflow-hidden bg-[#0F0F0F]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMeDcL2kjT7GoHdt4045NOwrnLk0HWCsSH9tlRYZJlIIVKOkZGa34CjqIDC80W0dzZiEsbAv2FP9Yn71pnBiQTX_fhOvPop4gg9UbjE3MU1plNYemum-N1KPHjdJ597P3GtvrikI41UrexgdGvtsx9LosgMfXQXC2w5fosICBk1lSO4L3Ih6Qo6vdXWVAlGIPD68dEpbhuwvxjVp58tyuMN3NsW1yKxPzhoqbZl_N3CRHKY0U" alt="Antarmuka aplikasi Voxly" class="w-full h-full object-cover" data-stitch-original-src="59b683b41388545a===../../images/proj_voxly.jpg">
+            </div>
+            <div class="flex flex-col gap-2 flex-1">
+              <div class="flex items-center justify-between">
+                <span class="font-mono-code text-xs accent-text tabular-nums" style="color: var(--nx-accent);">2024 · SOLO DEV</span>
+                <span class="text-xs text-white/50">04</span>
+              </div>
+              <h3 class="text-xl font-bold text-white">Voxly</h3>
+              <p class="text-sm text-white/70 flex-1">Aplikasi English learning dengan latihan kosakata interaktif dan kuis untuk belajar bahasa Inggris.</p>
+              <div class="flex flex-wrap gap-1.5 pt-2">
+                <span class="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#262626] font-mono-code text-[11px] text-white/75">HTML</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#262626] font-mono-code text-[11px] text-white/75">CSS</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#262626] font-mono-code text-[11px] text-white/75">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Portofolio 2025 -->
+          <article class="tilt-card md:col-span-2 lg:col-span-2 rounded-2xl bg-[#141414] border border-[#262626] p-4 flex flex-col md:flex-row gap-6 hover:border-white/30">
+            <div class="md:w-1/2 aspect-video rounded-xl overflow-hidden bg-[#0F0F0F] shrink-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDe7kYUxF7CHKJSsgyzkltXKVro-p6q33fuF4i4kLIzGVKy2p5Eb28GrbVhTFwngkHd28_fXJjs8jGvewr7At4CppSwpO7G3RhlLkkJCvklByQvxarsyY-M5CDKNQQ-JkHGxpY4RqlqMBZ8Ln6AhUqyhmICEPzqJkrvKE6jcqH5OuoV62lcyV5dl81Jx_4Yw4xfsk_mk0B73eIL-nzhfpGb4Tz4qHmsGV6P-lPUuGN3Dj0E8oiJxkk_HQ" alt="Portofolio 3D Interaktif 2025" class="w-full h-full object-cover" data-stitch-original-src="4feab3ebf0c7f03a===../../images/proj_portfolio.jpg">
+            </div>
+            <div class="flex flex-col justify-between gap-3 py-1">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono-code text-xs accent-text tabular-nums" style="color: var(--nx-accent);">2025 · FEATURED</span>
+                  <span class="text-xs text-white/50">05</span>
+                </div>
+                <h3 class="text-2xl font-bold text-white">Portofolio 3D Interaktif</h3>
+                <p class="text-sm text-white/70">Portofolio pribadi dinamis dengan kanvas interaktif Nexa, lapisan 3D ambient, animasi scroll-driven, dan pengelolaan data via Supabase.</p>
+              </div>
+              <div class="flex flex-wrap gap-1.5 pt-2">
+                <span class="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#262626] font-mono-code text-[11px] text-white/75">Next.js 15</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#262626] font-mono-code text-[11px] text-white/75">TypeScript</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#262626] font-mono-code text-[11px] text-white/75">Tailwind v4</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#262626] font-mono-code text-[11px] text-white/75">Supabase</span>
+                <span class="px-2.5 py-1 rounded-md bg-[#0A0A0A] border border-[#262626] font-mono-code text-[11px] text-white/75">Vercel</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7.6 Experience Section -->
+    <section id="experience" class="bg-[#0D0D0D] py-20 px-6 sm:px-10 lg:px-16 border-b border-[#262626]">
+      <div class="max-w-4xl mx-auto flex flex-col gap-10">
+        <div class="flex flex-col gap-2">
+          <span class="font-mono-code text-xs uppercase tracking-widest accent-text" style="color: var(--nx-accent);">PENGALAMAN &amp; PENDIDIKAN</span>
+          <h2 class="font-archivo font-extrabold text-3xl sm:text-4xl text-white">Experience</h2>
+        </div>
+
+        <div class="relative pl-8 border-l-2 border-[#262626] flex flex-col gap-8">
+          <div class="relative">
+            <span class="absolute -left-[41px] top-1.5 w-4 h-4 rounded-full accent-bg border-4 border-[#0D0D0D]" style="background-color: var(--nx-accent);" aria-hidden="true"></span>
+            <div class="rounded-2xl bg-[#141414] border border-[#262626] p-6 flex flex-col gap-2">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="font-mono-code text-xs accent-text" style="color: var(--nx-accent);">PONDOK IT</span>
+                <span class="px-3 py-1 rounded-full bg-[#0A0A0A] border border-[#262626] font-mono-code text-xs text-white/75">5 bulan</span>
+              </div>
+              <h3 class="text-xl font-bold text-white">Pendidikan / Pelatihan Intensif Web Development &amp; Programming</h3>
+              <p class="text-sm text-white/70 leading-relaxed">
+                Menyelesaikan berbagai latihan koding intensif serta membangun proyek-proyek pembelajaran aplikasi web dari perancangan UI hingga integrasi database sederhana selama masa pendidikan di Pondok IT.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7.7 Contact Section -->
+    <section id="contact" class="bg-[#0A0A0A] py-20 px-6 sm:px-10 lg:px-16 border-b border-[#262626]">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12">
+        <!-- Form -->
+        <div class="lg:col-span-7 rounded-2xl bg-[#141414] border border-[#262626] p-6 sm:p-8 flex flex-col gap-6">
+          <div class="flex flex-col gap-1">
+            <span class="font-mono-code text-xs uppercase tracking-widest accent-text" style="color: var(--nx-accent);">KIRIM PESAN</span>
+            <h2 class="font-archivo font-extrabold text-2xl sm:text-3xl text-white">Mari Berkolaborasi</h2>
+          </div>
+
+          <form id="contact-form" class="flex flex-col gap-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="flex flex-col gap-1.5">
+                <label for="c-name" class="text-xs font-medium text-white/80">Nama</label>
+                <input id="c-name" type="text" required placeholder="Nama Anda" class="rounded-xl bg-[#0A0A0A] border border-[#262626] px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-white focus:ring-0">
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <label for="c-email" class="text-xs font-medium text-white/80">Email</label>
+                <input id="c-email" type="email" required placeholder="email@domain.com" class="rounded-xl bg-[#0A0A0A] border border-[#262626] px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-white focus:ring-0">
+              </div>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="c-subject" class="text-xs font-medium text-white/80">Subjek (opsional)</label>
+              <input id="c-subject" type="text" placeholder="Kesempatan Magang / Proyek Kolaborasi" class="rounded-xl bg-[#0A0A0A] border border-[#262626] px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-white focus:ring-0">
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="c-message" class="text-xs font-medium text-white/80">Pesan</label>
+              <textarea id="c-message" rows="4" required placeholder="Ceritakan kebutuhan atau proyek Anda..." class="rounded-xl bg-[#0A0A0A] border border-[#262626] px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-white focus:ring-0"></textarea>
+            </div>
+            <div class="flex items-center justify-between gap-4 pt-2">
+              <button type="submit" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl font-semibold text-sm accent-bg transition-transform hover:scale-[1.02]" style="background-color: var(--nx-accent); color: var(--nx-accent-ink);">
+                <span>Kirim Pesan</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">send</span>
+              </button>
+              <span id="form-toast" hidden class="text-xs font-semibold accent-text" style="color: var(--nx-accent);">Pesan terkirim! Terima kasih.</span>
+            </div>
+          </form>
+        </div>
+
+        <!-- Direct Contact Info -->
+        <div class="lg:col-span-5 flex flex-col justify-between gap-8">
+          <div class="flex flex-col gap-4">
+            <span class="font-mono-code text-xs uppercase tracking-widest accent-text" style="color: var(--nx-accent);">KONTAK LANGSUNG</span>
+            <p class="text-base text-white/80 leading-relaxed text-pretty">
+              Terima kasih telah melihat portofolio saya. Saya selalu antusias untuk belajar hal baru dan terbuka untuk kesempatan magang maupun proyek kolaborasi. Silakan hubungi saya kapan saja melalui:
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <a href="mailto:ashrawyhanan1117@gmail.com" class="rounded-xl bg-[#141414] border border-[#262626] p-4 flex items-center justify-between gap-3 hover:border-white/30 transition-colors">
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-xl accent-text" style="color: var(--nx-accent);" aria-hidden="true">mail</span>
+                <div class="flex flex-col">
+                  <span class="text-xs text-white/55">Email</span>
+                  <span class="text-sm font-semibold text-white">ashrawyhanan1117@gmail.com</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-base text-white/60" aria-hidden="true">arrow_outward</span>
+            </a>
+
+            <a href="https://wa.me/6287755889669" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-[#141414] border border-[#262626] p-4 flex items-center justify-between gap-3 hover:border-white/30 transition-colors">
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-xl accent-text" style="color: var(--nx-accent);" aria-hidden="true">chat</span>
+                <div class="flex flex-col">
+                  <span class="text-xs text-white/55">WhatsApp</span>
+                  <span class="text-sm font-semibold text-white tabular-nums">+6287755889669</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-base text-white/60" aria-hidden="true">arrow_outward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7.8 Footer -->
+    <footer class="bg-[#0A0A0A] py-10 px-6 sm:px-10 lg:px-16">
+      <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <span class="text-xs text-white/60">© 2025 A Hanan Ashrawi Manap</span>
+        <div class="flex items-center gap-6 text-xs text-white/70">
+          <a href="#home" class="hover:text-white transition-colors">Home</a>
+          <a href="#projects" class="hover:text-white transition-colors">Projects</a>
+          <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+        </div>
+        <span class="font-mono-code text-xs text-white/50">Built with Next.js · Supabase · Vercel</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const heroCanvas = document.getElementById('hero-canvas');
+      const toolButtons = document.querySelectorAll('.tool-btn');
+      const activeToolName = document.getElementById('active-tool-name');
+      const swatchButtons = document.querySelectorAll('.swatch-btn');
+      const disciplineEl = document.getElementById('discipline-rotator');
+      const menuToggle = document.getElementById('menu-toggle');
+      const mobileNav = document.getElementById('mobile-nav');
+      const resetBtn = document.getElementById('reset-canvas');
+      const contactForm = document.getElementById('contact-form');
+      const formToast = document.getElementById('form-toast');
+
+      // Cursor-reactive grid glow (khusus slide pertama #home)
+      const heroSection = document.getElementById('home');
+      if (heroSection && heroCanvas) {
+        const updateCursorGlow = function (e) {
+          const rect = heroCanvas.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          root.style.setProperty('--cursor-x', x.toFixed(1) + 'px');
+          root.style.setProperty('--cursor-y', y.toFixed(1) + 'px');
+        };
+        heroSection.addEventListener('pointermove', updateCursorGlow);
+        heroSection.addEventListener('mousemove', updateCursorGlow);
+      }
+
+      // Rotating discipline label (PRD §14)
+      const disciplines = ['Web Development', 'AI Integration', 'Prompt Engineering', 'Problem Solving'];
+      let idx = 0;
+      setInterval(function () {
+        idx = (idx + 1) % disciplines.length;
+        if (disciplineEl) disciplineEl.textContent = disciplines[idx];
+      }, 2400);
+
+      // Tool rail switching
+      toolButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const tool = btn.getAttribute('data-tool') || 'Select';
+          if (activeToolName) activeToolName.textContent = tool;
+
+          toolButtons.forEach(function (b) {
+            const isActive = b === btn;
+            b.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+            if (isActive) {
+              b.style.backgroundColor = 'var(--nx-accent)';
+              b.style.color = 'var(--nx-accent-ink)';
+              b.classList.remove('text-white/65', 'hover:text-white', 'hover:bg-white/10');
+            } else {
+              b.style.backgroundColor = '';
+              b.style.color = '';
+              b.classList.add('text-white/65', 'hover:text-white', 'hover:bg-white/10');
+            }
+          });
+        });
+      });
+
+      // Theme Swatches (lime, violet, sky, coral, rose)
+      swatchButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const hex = btn.getAttribute('data-hex');
+          const glow = btn.getAttribute('data-glow');
+          const grid = btn.getAttribute('data-grid');
+          if (hex && glow && grid) {
+            root.style.setProperty('--nx-accent', hex);
+            root.style.setProperty('--nx-accent-glow', glow);
+            root.style.setProperty('--nx-grid-glow', grid);
+          }
+          swatchButtons.forEach(function (b) {
+            const active = b === btn;
+            b.setAttribute('aria-checked', active ? 'true' : 'false');
+            b.classList.toggle('ring-2', active);
+            b.classList.toggle('ring-white', active);
+            b.classList.toggle('ring-offset-2', active);
+            b.classList.toggle('ring-offset-[#0A0A0A]', active);
+            b.classList.toggle('opacity-80', !active);
+          });
+        });
+      });
+
+      // Reset button
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          root.style.setProperty('--cursor-x', '68%');
+          root.style.setProperty('--cursor-y', '44%');
+          const selectBtn = document.querySelector('.tool-btn[data-tool="Select"]');
+          if (selectBtn) selectBtn.click();
+          const limeBtn = document.querySelector('.swatch-btn[data-hex="#C6F432"]');
+          if (limeBtn) limeBtn.click();
+        });
+      }
+
+      // Hamburger menu
+      if (menuToggle && mobileNav) {
+        menuToggle.addEventListener('click', function () {
+          const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+          menuToggle.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+          mobileNav.hidden = expanded;
+        });
+      }
+
+      // Contact form submit feedback
+      if (contactForm && formToast) {
+        contactForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          formToast.hidden = false;
+          contactForm.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
