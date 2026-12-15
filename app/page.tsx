@@ -19,6 +19,23 @@ export default async function Page() {
 
   return (
     <div className="flex min-h-screen flex-col bg-background">
+      {profile && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'Person',
+              name: profile.fullName,
+              jobTitle: profile.role,
+              description: profile.bio,
+              email: `mailto:${profile.email}`,
+              telephone: profile.phoneWa,
+              sameAs: [profile.socials.github, profile.socials.linkedin].filter(Boolean),
+            }),
+          }}
+        />
+      )}
       <Nav />
       <main id="main" className="flex-1">
         {profile && <HeroNexa profile={profile} stats={stats} />}
