@@ -22,20 +22,20 @@ const figtree = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'),
   title: {
-    default: 'A Hanan Ashrawi Manap — Web Developer & AI Enthusiast',
-    template: '%s — A Hanan Ashrawi Manap',
+    default: 'Hanan | Web & AI Dev',
+    template: '%s | Hanan.dev',
   },
   description: profile.bio,
   openGraph: {
     type: 'website',
     locale: 'id_ID',
-    siteName: 'A Hanan Ashrawi Manap',
-    title: 'A Hanan Ashrawi Manap — Web Developer & AI Enthusiast',
+    siteName: 'Hanan.dev',
+    title: 'Hanan | Web & AI Dev',
     description: profile.bio,
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'A Hanan Ashrawi Manap — Web Developer & AI Enthusiast',
+    title: 'Hanan | Web & AI Dev',
     description: profile.bio,
   },
   robots: { index: true, follow: true },

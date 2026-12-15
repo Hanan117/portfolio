@@ -60,7 +60,7 @@ export function Nav() {
           >
             AH
           </span>
-          <span className="font-display text-base font-bold tracking-wide text-white">ASHRAWI</span>
+          <span className="font-display text-base font-bold tracking-wide text-white">Hanan.dev</span>
         </a>
 
         <nav aria-label="Navigasi utama" className="hidden items-center gap-7 lg:flex">
