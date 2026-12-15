@@ -25,7 +25,7 @@ export function About({ profile }: { profile: Profile }) {
   const socials = [
     { label: 'GitHub', href: profile.socials.github },
     { label: 'LinkedIn', href: profile.socials.linkedin },
-  ]
+  ].filter((s): s is { label: string; href: string } => Boolean(s.href))
 
   return (
     <section id="about" className="border-b border-border bg-background px-6 py-20 sm:px-10 lg:px-16">
@@ -89,22 +89,24 @@ export function About({ profile }: { profile: Profile }) {
             })}
           </div>
 
-          <Reveal delay={0.45}>
-            <div className="flex flex-wrap items-center gap-3 pt-2">
-              {socials.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.href ?? '#contact'}
-                  target={social.href ? '_blank' : undefined}
-                  rel={social.href ? 'noopener noreferrer' : undefined}
-                  className="inline-flex items-center gap-2 rounded-lg border border-border bg-surface px-4 py-2 text-xs font-semibold text-white transition-colors hover:border-white/30 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--nx-accent)]"
-                >
-                  <span>{social.label}</span>
-                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                </a>
-              ))}
-            </div>
-          </Reveal>
+          {socials.length > 0 && (
+            <Reveal delay={0.45}>
+              <div className="flex flex-wrap items-center gap-3 pt-2">
+                {socials.map((social) => (
+                  <a
+                    key={social.label}
+                    href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-lg border border-border bg-surface px-4 py-2 text-xs font-semibold text-white transition-colors hover:border-white/30 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--nx-accent)]"
+                  >
+                    <span>{social.label}</span>
+                    <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                  </a>
+                ))}
+              </div>
+            </Reveal>
+          )}
         </div>
       </div>
     </section>
