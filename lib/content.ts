@@ -64,7 +64,7 @@ export const profile: Profile = {
 export const stats: Stat[] = [
   { label: 'Projects', value: '5', caption: 'Built solo', icon: 'folder', sortOrder: 1 },
   { label: 'Training', value: '05', caption: 'Months at Pondok IT', icon: 'calendar', sortOrder: 2 },
-  { label: 'Year', value: '2025', caption: 'Portfolio edition', icon: 'globe', sortOrder: 3 },
+  { label: 'Year', value: '2026', caption: 'Portfolio edition', icon: 'globe', sortOrder: 3 },
 ]
 
 const processLine =
@@ -134,7 +134,7 @@ export const projects: Project[] = [
   {
     slug: 'portofolio',
     title: 'Portofolio',
-    year: 2025,
+    year: 2026,
     role: 'Solo Developer',
     summary:
       'Portofolio pribadi yang menampilkan profil, skill, proyek, dan pengalaman.',

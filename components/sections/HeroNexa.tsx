@@ -229,7 +229,7 @@ export function HeroNexa({ profile, stats }: { profile: Profile; stats: Stat[] }
               <span>{activeTool}</span>
               <MousePointer2 className="h-4 w-4 text-white/80" aria-hidden="true" />
             </span>
-            <span className="font-mono-code text-xs text-white/60">Portfolio 2025</span>
+            <span className="font-mono-code text-xs text-white/60">Portfolio 2026</span>
           </div>
 
           <div className="my-auto flex max-w-2xl flex-col items-start gap-6">
