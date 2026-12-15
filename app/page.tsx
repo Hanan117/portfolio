@@ -5,6 +5,7 @@ import { About } from '@/components/sections/About'
 import { Skills } from '@/components/sections/Skills'
 import { Projects } from '@/components/sections/Projects'
 import { Experience } from '@/components/sections/Experience'
+import { Contact } from '@/components/sections/Contact'
 import { getExperience, getProfile, getProjects, getSkills, getStats } from '@/lib/queries'
 
 export default async function Page() {
@@ -25,6 +26,7 @@ export default async function Page() {
         <Skills skills={skills} />
         <Projects projects={projects} />
         <Experience items={experience} />
+        {profile && <Contact profile={profile} />}
       </main>
       {profile && <Footer profile={profile} />}
     </div>
