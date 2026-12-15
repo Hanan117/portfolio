@@ -26,6 +26,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: accentBootstrap }} />
       </head>
       <body>
+        <a
+          href="#main"
+          className="sr-only rounded-md bg-surface px-4 py-2 text-sm font-semibold text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:outline-2 focus:outline-offset-2 focus:outline-[color:var(--nx-accent)]"
+        >
+          Lompat ke konten
+        </a>
         <ThemeProvider>
           <LenisProvider>{children}</LenisProvider>
         </ThemeProvider>
