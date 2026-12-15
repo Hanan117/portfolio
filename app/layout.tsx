@@ -1,5 +1,7 @@
 import localFont from 'next/font/local'
 import './globals.css'
+import { ThemeProvider } from '@/components/providers/ThemeProvider'
+import { LenisProvider } from '@/components/providers/LenisProvider'
 
 const archivo = localFont({
   src: './fonts/archivo-latin.woff2',
@@ -15,10 +17,19 @@ const figtree = localFont({
   display: 'swap',
 })
 
+const accentBootstrap = `try{var a=localStorage.getItem('portfolio-accent');if(a){var m={"#C6F432":["rgba(198,244,50,0.25)","rgba(198,244,50,0.16)"],"#A78BFA":["rgba(167,139,250,0.25)","rgba(167,139,250,0.16)"],"#5CCBFF":["rgba(92,203,255,0.25)","rgba(92,203,255,0.16)"],"#FF7A59":["rgba(255,122,89,0.25)","rgba(255,122,89,0.16)"],"#FF6FB5":["rgba(255,111,181,0.25)","rgba(255,111,181,0.16)"]}[a.toUpperCase()];if(m){var s=document.documentElement.style;s.setProperty('--nx-accent',a);s.setProperty('--nx-accent-glow',m[0]);s.setProperty('--nx-grid-glow',m[1])}}}catch(e){}`
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="id" className={`${archivo.variable} ${figtree.variable}`}>
-      <body>{children}</body>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: accentBootstrap }} />
+      </head>
+      <body>
+        <ThemeProvider>
+          <LenisProvider>{children}</LenisProvider>
+        </ThemeProvider>
+      </body>
     </html>
   )
 }
