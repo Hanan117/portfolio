@@ -1,7 +1,10 @@
 'use client'
 
-import { motion, useReducedMotion } from 'motion/react'
+import { useEffect, useRef } from 'react'
+import { cn } from '@/lib/utils'
 
+// Content is visible by default; it is only hidden once JS confirms it is below the fold.
+// That keeps reduced-motion users, no-JS users and crawlers from ever seeing empty sections.
 export function Reveal({
   children,
   delay = 0,
@@ -11,19 +14,41 @@ export function Reveal({
   delay?: number
   className?: string
 }) {
-  const reducedMotion = useReducedMotion()
+  const ref = useRef<HTMLDivElement>(null)
 
-  if (reducedMotion) return <div className={className}>{children}</div>
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+
+    const rect = el.getBoundingClientRect()
+    if (rect.top <= window.innerHeight) return
+
+    el.dataset.hidden = 'true'
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          el.dataset.shown = 'true'
+          observer.disconnect()
+        }
+      },
+      { threshold: 0.15 }
+    )
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [])
 
   return (
-    <motion.div
-      className={className}
-      initial={{ opacity: 0, y: 24 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.3 }}
-      transition={{ duration: 0.5, delay }}
+    <div
+      ref={ref}
+      data-reveal=""
+      style={delay ? { transitionDelay: `${delay}s` } : undefined}
+      className={cn(
+        'transition-[opacity,transform] duration-500 ease-out motion-reduce:transition-none',
+        className
+      )}
     >
       {children}
-    </motion.div>
+    </div>
   )
 }

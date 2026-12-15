@@ -38,7 +38,7 @@ export function ProjectCard({
   }
 
   return (
-    <motion.div style={reducedMotion ? undefined : { y }} className={cn(wide && 'md:col-span-2')}>
+    <motion.div style={reducedMotion ? undefined : { y }} className={cn(wide && 'md:col-span-2 lg:col-span-3')}>
       <Link
         href={`/projects/${project.slug}`}
         aria-label={`Lihat detail proyek ${project.title}`}

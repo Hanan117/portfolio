@@ -67,8 +67,17 @@ body {
 }
 
 .character-blend {
-  mask-image: linear-gradient(to bottom, #000 76%, transparent 100%);
-  -webkit-mask-image: linear-gradient(to bottom, #000 76%, transparent 100%);
+  mask-image:
+    linear-gradient(to right, transparent 0%, #000 18%),
+    linear-gradient(to bottom, transparent 0%, #000 12%),
+    linear-gradient(to bottom, #000 82%, transparent 100%);
+  mask-composite: intersect;
+  -webkit-mask-image:
+    linear-gradient(to right, transparent 0%, #000 18%),
+    linear-gradient(to bottom, transparent 0%, #000 12%),
+    linear-gradient(to bottom, #000 82%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-repeat: no-repeat;
 }
 
 .tilt-card {
@@ -76,6 +85,11 @@ body {
   transition:
     transform 220ms cubic-bezier(0.2, 0, 0, 1),
     border-color 200ms ease;
+}
+
+[data-reveal][data-hidden="true"]:not([data-shown="true"]) {
+  opacity: 0;
+  transform: translateY(24px);
 }
 
 @media (prefers-reduced-motion: reduce) {
