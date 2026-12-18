@@ -101,6 +101,7 @@ export const projects: Project[] = [
     gallery: [],
     featured: true,
     sortOrder: 2,
+    demoUrl: 'https://lifeup-delta.vercel.app',
   },
   {
     slug: 'literacy',
