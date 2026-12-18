@@ -1,4 +1,4 @@
-export type Profile = {
+﻿export type Profile = {
   fullName: string
   role: string
   bio: string
@@ -74,7 +74,7 @@ export const projects: Project[] = [
   {
     slug: 'santri-permit',
     title: 'Santri Permit',
-    year: 2024,
+    year: 2026,
     role: 'Solo Developer',
     summary:
       'Aplikasi perizinan santri untuk memudahkan pengelolaan izin keluar-masuk pondok.',
@@ -85,11 +85,12 @@ export const projects: Project[] = [
     gallery: [],
     featured: true,
     sortOrder: 1,
+    demoUrl: 'https://santri-permitt.vercel.app/',
   },
   {
     slug: 'lifeup',
     title: 'LifeUp',
-    year: 2024,
+    year: 2026,
     role: 'Solo Developer',
     summary:
       'Aplikasi habit creation untuk membantu pengguna membangun kebiasaan baik.',
@@ -104,7 +105,7 @@ export const projects: Project[] = [
   {
     slug: 'literacy',
     title: 'Literacy',
-    year: 2024,
+    year: 2026,
     role: 'Solo Developer',
     summary:
       'Aplikasi baca buku untuk membantu pengguna mengelola reading list.',
@@ -119,7 +120,7 @@ export const projects: Project[] = [
   {
     slug: 'voxly',
     title: 'Voxly',
-    year: 2024,
+    year: 2026,
     role: 'Solo Developer',
     summary:
       'Aplikasi English learning untuk membantu pengguna belajar bahasa Inggris.',
@@ -130,6 +131,7 @@ export const projects: Project[] = [
     gallery: [],
     featured: true,
     sortOrder: 4,
+    demoUrl: 'https://voxly-mu.vercel.app/',
   },
   {
     slug: 'portofolio',
@@ -171,3 +173,6 @@ export const experience: Experience[] = [
     sortOrder: 1,
   },
 ]
+
+
+

@@ -50,17 +50,15 @@ export function Nav() {
       <div className="flex h-16 w-full items-center justify-between gap-4 px-5 sm:px-6">
         <a
           href="#home"
-          className="flex items-center gap-3 rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--nx-accent)]"
+          className="flex items-center rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--nx-accent)]"
           aria-label="A Hanan Ashrawi Manap — kembali ke atas"
         >
           <span
-            className="inline-flex h-9 w-9 items-center justify-center rounded-lg font-display text-sm font-black tracking-tight"
-            style={{ backgroundColor: 'var(--nx-accent)', color: 'var(--nx-accent-ink)' }}
-            aria-hidden="true"
+            className="font-display text-base font-bold tracking-wide"
+            style={{ color: 'var(--nx-accent)' }}
           >
-            AH
+            Hanan.dev
           </span>
-          <span className="font-display text-base font-bold tracking-wide text-white">Hanan.dev</span>
         </a>
 
         <nav aria-label="Navigasi utama" className="hidden items-center gap-7 lg:flex">

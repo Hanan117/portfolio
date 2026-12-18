@@ -3,6 +3,7 @@ import localFont from 'next/font/local'
 import './globals.css'
 import { ThemeProvider } from '@/components/providers/ThemeProvider'
 import { LenisProvider } from '@/components/providers/LenisProvider'
+import { Preloader } from '@/components/providers/Preloader'
 import { profile } from '@/lib/content'
 
 const archivo = localFont({
@@ -45,7 +46,7 @@ const accentBootstrap = `try{var a=localStorage.getItem('portfolio-accent');if(a
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="id" className={`${archivo.variable} ${figtree.variable}`}>
+    <html lang="id" className={`${archivo.variable} ${figtree.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: accentBootstrap }} />
       </head>
@@ -59,6 +60,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ThemeProvider>
           <LenisProvider>{children}</LenisProvider>
         </ThemeProvider>
+        <Preloader />
       </body>
     </html>
   )
