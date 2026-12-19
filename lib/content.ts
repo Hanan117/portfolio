@@ -117,6 +117,7 @@ export const projects: Project[] = [
     gallery: [],
     featured: true,
     sortOrder: 3,
+    demoUrl: 'https://literacy-lovat.vercel.app',
   },
   {
     slug: 'voxly',
