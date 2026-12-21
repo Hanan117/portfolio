@@ -28,9 +28,9 @@ export function About({ profile }: { profile: Profile }) {
   ].filter((s): s is { label: string; href: string } => Boolean(s.href))
 
   return (
-    <section id="about" className="border-b border-border bg-background px-6 py-20 sm:px-10 lg:px-16">
+    <section id="about" className="scroll-mt-16 border-b border-border bg-background px-6 py-20 sm:px-10 lg:px-16">
       <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 lg:grid-cols-12">
-        <Reveal className="lg:col-span-5">
+        <Reveal className="lg:col-span-5" variant="left">
           <div className="rounded-2xl border border-border bg-surface p-3">
             <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-[#0F0F0F]">
               <Image
@@ -45,7 +45,7 @@ export function About({ profile }: { profile: Profile }) {
         </Reveal>
 
         <div className="flex flex-col gap-6 lg:col-span-7">
-          <Reveal delay={0.05}>
+          <Reveal delay={0.05} variant="right">
             <div className="flex flex-wrap items-center gap-3">
               <span
                 className="font-mono-code text-xs uppercase tracking-widest"
@@ -59,7 +59,7 @@ export function About({ profile }: { profile: Profile }) {
             </div>
           </Reveal>
 
-          <Reveal delay={0.1}>
+          <Reveal delay={0.1} variant="right">
             <div>
               <h2 className="font-display text-3xl font-extrabold text-white sm:text-4xl">
                 {profile.fullName}
@@ -70,7 +70,7 @@ export function About({ profile }: { profile: Profile }) {
             </div>
           </Reveal>
 
-          <Reveal delay={0.15}>
+          <Reveal delay={0.15} variant="right">
             <p className="text-pretty text-base leading-relaxed text-white/75">{profile.bio}</p>
           </Reveal>
 

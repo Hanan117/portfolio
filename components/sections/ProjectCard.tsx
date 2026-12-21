@@ -2,7 +2,14 @@
 
 import Image from 'next/image'
 import Link from 'next/link'
-import { motion, useReducedMotion, useTransform, type MotionValue } from 'motion/react'
+import {
+  motion,
+  useMotionValue,
+  useReducedMotion,
+  useSpring,
+  useTransform,
+  type MotionValue,
+} from 'motion/react'
 import { useRef } from 'react'
 import { ArrowUpRight } from 'lucide-react'
 import { cn } from '@/lib/utils'
@@ -17,12 +24,20 @@ export function ProjectCard({
   index: number
   progress: MotionValue<number>
 }) {
-  const ref = useRef<HTMLDivElement>(null)
+  const ref = useRef<HTMLElement>(null)
   const reducedMotion = useReducedMotion()
   const wide = project.slug === 'portofolio'
   const direction = index % 2 === 0 ? 1 : -1
   const y = useTransform(progress, [0, 1], [28 * direction, -28 * direction])
   const external = Boolean(project.demoUrl)
+
+  const rotateX = useMotionValue(0)
+  const rotateY = useMotionValue(0)
+  const lift = useMotionValue(0)
+  const spring = { stiffness: 260, damping: 24, mass: 0.5 }
+  const smoothRotateX = useSpring(rotateX, spring)
+  const smoothRotateY = useSpring(rotateY, spring)
+  const smoothLift = useSpring(lift, spring)
 
   const handlePointerMove = (e: React.PointerEvent) => {
     if (reducedMotion || window.matchMedia('(pointer: coarse)').matches) return
@@ -31,18 +46,27 @@ export function ProjectCard({
     const rect = el.getBoundingClientRect()
     const px = (e.clientX - rect.left) / rect.width - 0.5
     const py = (e.clientY - rect.top) / rect.height - 0.5
-    el.style.transform = `perspective(900px) rotateX(${-py * 6}deg) rotateY(${px * 6}deg) translateY(-4px)`
+    rotateX.set(-py * 6)
+    rotateY.set(px * 6)
+    lift.set(-4)
   }
 
   const handlePointerLeave = () => {
-    if (ref.current) ref.current.style.transform = ''
+    rotateX.set(0)
+    rotateY.set(0)
+    lift.set(0)
   }
 
   const card = (
-    <article
+    <motion.article
       ref={ref}
       onPointerMove={handlePointerMove}
       onPointerLeave={handlePointerLeave}
+      style={
+        reducedMotion
+          ? undefined
+          : { rotateX: smoothRotateX, rotateY: smoothRotateY, y: smoothLift, transformPerspective: 900 }
+      }
       className={cn(
         'tilt-card group flex h-full flex-col gap-4 rounded-2xl border border-border bg-surface p-4 transition-colors hover:border-white/30',
         wide && 'md:flex-row md:gap-6'
@@ -95,7 +119,7 @@ export function ProjectCard({
           </span>
         </div>
       </div>
-    </article>
+    </motion.article>
   )
 
   return (

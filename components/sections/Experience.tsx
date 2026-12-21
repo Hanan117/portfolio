@@ -14,7 +14,7 @@ export function Experience({ items }: { items: ExperienceItem[] }) {
   })
 
   return (
-    <section id="experience" className="border-b border-border bg-surface-2 px-6 py-20 sm:px-10 lg:px-16">
+    <section id="experience" className="scroll-mt-16 border-b border-border bg-surface-2 px-6 py-20 sm:px-10 lg:px-16">
       <div className="mx-auto flex max-w-4xl flex-col gap-10">
         <Reveal>
           <div className="flex flex-col gap-2">

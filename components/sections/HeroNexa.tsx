@@ -3,7 +3,7 @@
 import Image from 'next/image'
 import dynamic from 'next/dynamic'
 import { useEffect, useRef, useState } from 'react'
-import { useReducedMotion } from 'motion/react'
+import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react'
 import {
   ArrowRight,
   Brush,
@@ -66,6 +66,10 @@ export function HeroNexa({ profile, stats }: { profile: Profile; stats: Stat[] }
   const { accent, setAccent } = useAccent()
   const reducedMotion = useReducedMotion()
   const heroCanvasRef = useRef<HTMLDivElement>(null)
+  const sectionRef = useRef<HTMLElement>(null)
+  const { scrollYProgress } = useScroll({ target: sectionRef, offset: ['start start', 'end start'] })
+  const photoY = useTransform(scrollYProgress, [0, 1], [0, 60])
+  const textY = useTransform(scrollYProgress, [0, 1], [0, -24])
   const line1Ref = useRef<HTMLSpanElement>(null)
   const line2Ref = useRef<HTMLSpanElement>(null)
   const swatchRefs = useRef<(HTMLButtonElement | null)[]>([])
@@ -119,8 +123,9 @@ export function HeroNexa({ profile, stats }: { profile: Profile; stats: Stat[] }
   return (
     <section
       id="home"
+      ref={sectionRef}
       onPointerMove={handlePointerMove}
-      className="relative flex min-h-[760px] overflow-hidden border-b border-border lg:min-h-[820px]"
+      className="relative flex min-h-[calc(100svh_-_4rem)] scroll-mt-16 overflow-hidden border-b border-border"
     >
       <aside
         aria-label="Alat kanvas dan tema aksen"
@@ -205,26 +210,34 @@ export function HeroNexa({ profile, stats }: { profile: Profile; stats: Stat[] }
         <div className="nexa-grid-glow pointer-events-none absolute inset-0" aria-hidden="true" />
         <AmbientLayer color={accent} enabled={!reducedMotion} />
 
-        <div className="group absolute bottom-0 right-0 hidden h-[78%] w-[46%] md:block lg:w-[44%]">
-          <div className="absolute left-4 top-4 z-20 rounded-full border border-border bg-surface px-4 py-2 text-xs font-medium text-white opacity-0 shadow-lg transition-opacity duration-200 group-hover:opacity-100">
-            Hi, I am{' '}
-            <span className="font-semibold" style={{ color: 'var(--nx-accent)' }}>
-              A Hanan
-            </span>{' '}
-            👋
-          </div>
-          <Image
-            src={profile.heroPhotoUrl}
-            alt="Potret A Hanan Ashrawi Manap"
-            fill
-            priority
-            sizes="(min-width: 1024px) 44vw, 46vw"
-            className="character-blend object-contain object-bottom"
-          />
+        <div
+          className="hero-intro group absolute bottom-0 right-0 hidden h-[78%] w-[46%] md:block lg:w-[44%]"
+          style={{ animationDelay: '1100ms' }}
+        >
+          <motion.div
+            className="absolute inset-0"
+            style={reducedMotion ? undefined : { y: photoY }}
+          >
+            <div className="absolute left-4 top-4 z-20 rounded-full border border-border bg-surface px-4 py-2 text-xs font-medium text-white opacity-0 shadow-lg transition-opacity duration-200 group-hover:opacity-100">
+              Hi, I am{' '}
+              <span className="font-semibold" style={{ color: 'var(--nx-accent)' }}>
+                A Hanan
+              </span>{' '}
+              👋
+            </div>
+            <Image
+              src={profile.heroPhotoUrl}
+              alt="Potret A Hanan Ashrawi Manap"
+              fill
+              priority
+              sizes="(min-width: 1024px) 44vw, 46vw"
+              className="character-blend object-contain object-bottom"
+            />
+          </motion.div>
         </div>
 
-        <div className="relative z-20 mx-auto flex h-full max-w-7xl flex-col justify-between gap-10 px-6 pb-8 pt-6 sm:px-10 lg:px-14">
-          <div className="flex items-center gap-3">
+        <div className="relative z-20 mx-auto flex h-full max-w-7xl flex-col justify-between gap-10 px-6 pb-10 pt-10 sm:px-10 sm:pb-12 md:pt-14 lg:px-14">
+          <div className="hero-intro flex items-center gap-3" style={{ animationDelay: '1100ms' }}>
             <span className="inline-flex items-center gap-2 rounded-lg border border-border bg-surface px-3.5 py-1.5 text-xs font-medium text-white">
               <span>{activeTool}</span>
               <MousePointer2 className="h-4 w-4 text-white/80" aria-hidden="true" />
@@ -232,8 +245,14 @@ export function HeroNexa({ profile, stats }: { profile: Profile; stats: Stat[] }
             <span className="font-mono-code text-xs text-white/60">Portfolio 2026</span>
           </div>
 
-          <div className="my-auto flex max-w-2xl flex-col items-start gap-6">
-            <div className="inline-flex items-center gap-2.5 rounded-full border border-border bg-surface px-4 py-2">
+          <motion.div
+            className="my-auto flex max-w-2xl flex-col items-start gap-6"
+            style={reducedMotion ? undefined : { y: textY }}
+          >
+            <div
+              className="hero-intro inline-flex items-center gap-2.5 rounded-full border border-border bg-surface px-4 py-2"
+              style={{ animationDelay: '1180ms' }}
+            >
               <span
                 className="h-2 w-2 rounded-full"
                 style={{ backgroundColor: 'var(--nx-accent)' }}
@@ -246,7 +265,8 @@ export function HeroNexa({ profile, stats }: { profile: Profile; stats: Stat[] }
             </div>
 
             <h1
-              className="font-display text-5xl font-black uppercase leading-[0.94] tracking-tight sm:text-6xl lg:text-[84px]"
+              className="hero-intro font-display text-5xl font-black uppercase leading-[0.94] tracking-tight sm:text-6xl lg:text-[84px]"
+              style={{ animationDelay: '1260ms' }}
               contentEditable
               suppressContentEditableWarning
               spellCheck={false}
@@ -261,11 +281,19 @@ export function HeroNexa({ profile, stats }: { profile: Profile; stats: Stat[] }
               </span>
             </h1>
 
-            <p className="max-w-xl text-pretty text-base leading-relaxed text-white/75 sm:text-lg">
+            <p
+              className="hero-intro max-w-xl text-pretty text-base leading-relaxed text-white/75 sm:text-lg"
+              style={{ animationDelay: '1380ms' }}
+            >
               {profile.bio}
             </p>
+          </motion.div>
 
-            <div className="flex flex-wrap items-center gap-3 pt-2">
+          <div
+            className="hero-intro flex flex-col gap-8 xl:flex-row xl:items-end xl:justify-between"
+            style={{ animationDelay: '1500ms' }}
+          >
+            <div className="flex flex-wrap items-center gap-3">
               <a
                 href="#projects"
                 className="accent-glow inline-flex items-center justify-center gap-2.5 rounded-xl px-7 py-3.5 text-sm font-semibold transition-transform hover:scale-[1.02] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
@@ -282,30 +310,30 @@ export function HeroNexa({ profile, stats }: { profile: Profile; stats: Stat[] }
                 Contact Me
               </a>
             </div>
-          </div>
 
-          <div className="flex w-full justify-end pt-4">
-            <div className="grid w-full grid-cols-1 gap-3 sm:grid-cols-3 lg:w-auto">
-              {stats.map((stat) => {
-                const Icon = STAT_ICONS[stat.icon]
-                return (
-                  <article
-                    key={stat.label}
-                    className="flex min-w-[172px] flex-col gap-1.5 rounded-2xl border border-border bg-surface/65 px-5 py-4 backdrop-blur-sm"
-                  >
-                    <div className="flex items-center gap-2">
-                      <Icon className="h-4 w-4" style={{ color: 'var(--nx-accent)' }} aria-hidden="true" />
-                      <span className="font-mono-code text-[11px] uppercase tracking-wider text-white/65">
-                        {stat.label}
+            <div className="flex w-full justify-end xl:w-auto">
+              <div className="grid w-full grid-cols-1 gap-3 sm:grid-cols-3 xl:w-auto">
+                {stats.map((stat) => {
+                  const Icon = STAT_ICONS[stat.icon]
+                  return (
+                    <article
+                      key={stat.label}
+                      className="flex min-w-[172px] flex-col gap-1.5 rounded-2xl border border-border bg-surface/65 px-5 py-4 backdrop-blur-sm"
+                    >
+                      <div className="flex items-center gap-2">
+                        <Icon className="h-4 w-4" style={{ color: 'var(--nx-accent)' }} aria-hidden="true" />
+                        <span className="font-mono-code text-[11px] uppercase tracking-wider text-white/65">
+                          {stat.label}
+                        </span>
+                      </div>
+                      <span className="font-display text-2xl font-bold tabular-nums text-white sm:text-3xl">
+                        {stat.value}
                       </span>
-                    </div>
-                    <span className="font-display text-2xl font-bold tabular-nums text-white sm:text-3xl">
-                      {stat.value}
-                    </span>
-                    <span className="text-xs text-white/60">{stat.caption}</span>
-                  </article>
-                )
-              })}
+                      <span className="text-xs text-white/60">{stat.caption}</span>
+                    </article>
+                  )
+                })}
+              </div>
             </div>
           </div>
         </div>

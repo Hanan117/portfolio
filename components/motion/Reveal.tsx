@@ -8,10 +8,12 @@ import { cn } from '@/lib/utils'
 export function Reveal({
   children,
   delay = 0,
+  variant = 'up',
   className,
 }: {
   children: React.ReactNode
   delay?: number
+  variant?: 'up' | 'left' | 'right' | 'scale'
   className?: string
 }) {
   const ref = useRef<HTMLDivElement>(null)
@@ -41,7 +43,7 @@ export function Reveal({
   return (
     <div
       ref={ref}
-      data-reveal=""
+      data-reveal={variant}
       style={delay ? { transitionDelay: `${delay}s` } : undefined}
       className={cn(
         'transition-[opacity,transform] duration-500 ease-out motion-reduce:transition-none',

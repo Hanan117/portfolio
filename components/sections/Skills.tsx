@@ -10,7 +10,7 @@ const GROUPS: { category: Skill['category']; label: string; icon: LucideIcon }[]
 
 export function Skills({ skills }: { skills: Skill[] }) {
   return (
-    <section id="skills" className="border-b border-border bg-surface-2 px-6 py-20 sm:px-10 lg:px-16">
+    <section id="skills" className="scroll-mt-16 border-b border-border bg-surface-2 px-6 py-20 sm:px-10 lg:px-16">
       <div className="mx-auto flex max-w-6xl flex-col gap-10">
         <Reveal>
           <div className="flex flex-col gap-2">

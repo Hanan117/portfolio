@@ -9,7 +9,7 @@ export function LenisProvider({ children }: { children: React.ReactNode }) {
   if (reducedMotion) return <>{children}</>
 
   return (
-    <ReactLenis root options={{ lerp: 0.1 }}>
+    <ReactLenis root options={{ lerp: 0.1, anchors: true, stopInertiaOnNavigate: true }}>
       {children}
     </ReactLenis>
   )

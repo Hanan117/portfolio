@@ -14,7 +14,7 @@ export function Projects({ projects }: { projects: Project[] }) {
   })
 
   return (
-    <section id="projects" className="border-b border-border bg-background px-6 py-20 sm:px-10 lg:px-16">
+    <section id="projects" className="scroll-mt-16 border-b border-border bg-background px-6 py-20 sm:px-10 lg:px-16">
       <div className="mx-auto flex max-w-6xl flex-col gap-12">
         <Reveal>
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
