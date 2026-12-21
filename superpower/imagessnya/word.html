@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HANAN — Animated Gray (Tanpa BG)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@900&display=swap" rel="stylesheet">
+  <style>
+    html, body {
+      background: transparent !important;
+    }
+
+    @keyframes letterUp {
+      0% {
+        opacity: 0;
+        transform: translateY(105%);
+      }
+      16%, 78% {
+        opacity: 1;
+        transform: translateY(0%);
+      }
+      92%, 100% {
+        opacity: 0;
+        transform: translateY(-12%);
+      }
+    }
+
+    .hanan-letter {
+      display: inline-block;
+      animation: letterUp 3.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+      animation-fill-mode: both;
+    }
+  </style>
+</head>
+<body class="m-0 bg-transparent antialiased overflow-hidden">
+  <div
+    id="hanan-stage"
+    onclick="replayHanan()"
+    title="Klik untuk ulangi animasi"
+    class="w-full h-[128px] bg-transparent flex items-center justify-center px-4 select-none cursor-pointer"
+  >
+    <div
+      class="text-[#525252] font-black uppercase leading-none tracking-[-0.03em] flex items-center justify-center overflow-hidden"
+      style="font-family: 'Inter', system-ui, -apple-system, sans-serif; font-size: clamp(72px, 21vw, 118px);"
+      aria-label="HANAN"
+    >
+      <span class="hanan-letter" style="animation-delay: 0ms;">H</span>
+      <span class="hanan-letter" style="animation-delay: 120ms;">A</span>
+      <span class="hanan-letter" style="animation-delay: 240ms;">N</span>
+      <span class="hanan-letter" style="animation-delay: 360ms;">A</span>
+      <span class="hanan-letter" style="animation-delay: 480ms;">N</span>
+    </div>
+  </div>
+
+  <script>
+    function replayHanan() {
+      const letters = document.querySelectorAll('.hanan-letter');
+      letters.forEach((el) => {
+        el.style.animation = 'none';
+        void el.offsetWidth;
+        el.style.animation = '';
+      });
+    }
+  </script>
+</body>
+</html>
