@@ -142,13 +142,14 @@ export const projects: Project[] = [
     role: 'Solo Developer',
     summary:
       'Portofolio pribadi yang menampilkan profil, skill, proyek, dan pengalaman.',
-    process: 'Merancang UI, membangun dengan Next.js + Tailwind + Supabase, deploy ke Vercel.',
+    process: 'Merancang UI, membangun dengan Next.js + Tailwind + Three.js, deploy ke Vercel.',
     outcome: 'Portofolio live dengan konten dinamis dan pengalaman 3D interaktif.',
-    techStack: ['Next.js', 'TypeScript', 'Tailwind', 'Supabase', 'Vercel'],
-    thumbnailUrl: '/images/proj-portfolio.jpg',
+    techStack: ['Next.js', 'TypeScript', 'Tailwind', 'Three.js', 'Vercel'],
+    thumbnailUrl: '/images/proj-portfolio-2026.jpg',
     gallery: [],
     featured: true,
     sortOrder: 5,
+    demoUrl: 'https://hanan-dev-id.vercel.app/',
   },
 ]
 
